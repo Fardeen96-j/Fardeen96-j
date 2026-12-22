@@ -35,8 +35,8 @@
 ![](https://nirzak-streak-stats.vercel.app/?user=Fardeen96-j&theme=blue_navy&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Fardeen96-j&theme=blue_navy&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Fardeen96-j&theme=radical&no-frame=true&no-bg=false&margin-w=4)
+## 📈 Contribution Activity
+[![](https://github-readme-activity-graph.vercel.app/graph?username=Fardeen96-j&theme=tokyo-night)](https://github.com/Fardeen96-j)
 
 ---
 [![](https://visitcount.itsvg.in/api?id=Fardeen96-j&icon=0&color=0)](https://visitcount.itsvg.in)
